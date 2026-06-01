@@ -1,0 +1,16 @@
+{
+  "products": [
+    { "id": 1, "name": "سوار إنفينيتي", "price": 349, "category": "bracelets", "inStock": true },
+    { "id": 2, "name": "خاتم سيرينيتي", "price": 445, "category": "rings", "inStock": true },
+    { "id": 3, "name": "أقراط أورورا", "price": 295, "category": "earrings", "inStock": false },
+    { "id": 4, "name": "قلادة اللؤلؤ", "price": 389, "category": "necklaces", "inStock": true }
+  ],
+  "salesData": [
+    { "month": "يناير", "sales": 4200 },
+    { "month": "فبراير", "sales": 5600 },
+    { "month": "مارس", "sales": 7800 },
+    { "month": "أبريل", "sales": 6500 },
+    { "month": "مايو", "sales": 8900 },
+    { "month": "يونيو", "sales": 10200 }
+  ]
+}
